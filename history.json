@@ -1,11 +1,11 @@
 [
   {
-    "id": "51418807286",
-    "runNumber": 280,
+    "id": "51652295981",
+    "runNumber": 281,
     "tag": "@DailyTest",
     "ambiente": "certificacion",
-    "date": "2026-12-23T19:27:22Z",
-    "dateFormatted": "23/12/2026 19:27",
+    "date": "2026-12-24T19:24:11Z",
+    "dateFormatted": "24/12/2026 19:24",
     "total": 0,
     "passed": 0,
     "failed": 0,
@@ -16,7 +16,7 @@
     "commit": "4fcdcd81cffd7acf1bb950c77f738ab94e43f9da",
     "commitShort": "4fcdcd8",
     "actor": "MonoSama21",
-    "reportUrl": "https://MonoSama21.github.io/FE-GestionAcademica/reports/51418807286",
-    "actionsUrl": "https://github.com/MonoSama21/FE-GestionAcademica/actions/runs/51418807286"
+    "reportUrl": "https://MonoSama21.github.io/FE-GestionAcademica/reports/51652295981",
+    "actionsUrl": "https://github.com/MonoSama21/FE-GestionAcademica/actions/runs/51652295981"
   }
 ]
